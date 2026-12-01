@@ -13,6 +13,7 @@ repos:
         name: trim trailing whitespace
       - id: no-commit-to-branch
         args: ['--branch', 'main']
+        stages: [pre-push]
       - id: check-added-large-files
         name: check for added large files
       - id: detect-private-key
