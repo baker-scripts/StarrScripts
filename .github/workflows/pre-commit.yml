@@ -9,4 +9,4 @@ name: Pre-commit
 
 jobs:
   pre-commit:
-    uses: baker-scripts/.github/.github/workflows/pre-commit.yml@ac7d24b6b98b152aac4e73636a2cba72653828de # main
+    uses: baker-scripts/.github/.github/workflows/pre-commit.yml@00d9d40bb4b99f50bd9f14f3dad8e72b543c53f8 # main
