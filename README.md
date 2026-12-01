@@ -123,6 +123,13 @@ Script notes:
 - `f2b-dump.sh` uploads its report to termbin.com, a public paste service. Review the output first or remove the upload line.
 - `servarr/servarr_bot_merge.sh` expects a clone at `REPO_DIR` (set at the top of the script) with push access to `Servarr/Wiki`.
 
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks run the same lint, format, and validation checks as CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
 ## Contributing
 
 Issues and pull requests welcome. See the [contributing guidelines](https://github.com/baker-scripts/.github/blob/main/CONTRIBUTING.md) and [open an issue](https://github.com/baker-scripts/StarrScripts/issues) to discuss larger changes. Run `pre-commit run --all-files` before committing.
