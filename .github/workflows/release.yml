@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: bakerboy448/.github/.github/workflows/release-calver-gated.yml@958b5e1eca1f837b130d5c67a067287a5954aa73
+    uses: bakerboy448/.github/.github/workflows/release-calver-gated.yml@20b814217e8eb994fe62615a489ba460fc9f07fb
     with:
       sha: ${{ github.event.workflow_run.head_sha }}
       runner: '"ubuntu-latest"'
