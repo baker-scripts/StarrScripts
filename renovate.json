@@ -28,8 +28,7 @@
     ],
     "schedule": [
       "at any time"
-    ],
-    "automerge": true
+    ]
   },
   "packageRules": [
     {
@@ -62,30 +61,6 @@
       "groupSlug": "github-actions",
       "semanticCommitType": "chore",
       "automerge": true
-    },
-    {
-      "description": "GitHub Actions major \u2014 hold for review",
-      "matchManagers": [
-        "github-actions"
-      ],
-      "matchUpdateTypes": [
-        "major"
-      ],
-      "automerge": false,
-      "addLabels": [
-        "review-required"
-      ]
-    },
-    {
-      "description": "Any major \u2014 hold for review",
-      "matchUpdateTypes": [
-        "major"
-      ],
-      "automerge": false,
-      "addLabels": [
-        "major",
-        "review-required"
-      ]
     }
   ],
   "lockFileMaintenance": {
