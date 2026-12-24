@@ -1,9 +1,9 @@
 # StarrScripts
 
-Bash and Python utility scripts for Starr apps (Radarr, Sonarr, Lidarr, Readarr).
+Bash and Python scripts for Radarr, Sonarr, and the tools around them (qui, qbit_manage, Kometa, ZFS).
 
 ## Structure
-- `servarr/` — Shared Starr app utilities
+- `servarr/` — Servarr Wiki bot branch rebase script
 - Root scripts — Individual automation tools (backup, dedup, update, etc.)
 
 ## Conventions
